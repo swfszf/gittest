@@ -1,1 +1,6 @@
-test1.php
+<?php
+
+$a = 1;
+$b = 2;
+$c = $a + $b;
+echo $c;
